@@ -1,4 +1,5 @@
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route } from 'react-router-dom'
+import Home from './pages/Home'
 import Design1 from './pages/Design1'
 import Design2 from './pages/Design2'
 import Design3 from './pages/Design3'
@@ -8,7 +9,7 @@ import Design5 from './pages/Design5'
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<Navigate to="/1" replace />} />
+      <Route path="/" element={<Home />} />
       <Route path="/1" element={<Design1 />} />
       <Route path="/2" element={<Design2 />} />
       <Route path="/3" element={<Design3 />} />
